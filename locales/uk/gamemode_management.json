@@ -1,0 +1,6 @@
+{
+  "_comment": "Game management strings - to be populated during migration",
+  "spine": {
+    "gameMoved": "Переміщено {{game}} на позицію {{position}} у {{total}}"
+  }
+}
