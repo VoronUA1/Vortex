@@ -1,0 +1,8 @@
+{
+  "{{count}} ITM record": "один запис ITM",
+  "{{count}} ITM record_plural": "{{ count }} записів ITM",
+  "{{count}} deleted navmesh": "одна видалена навігаційна сітка",
+  "{{count}} deleted navmesh_plural": "{{ count }} видалених навігаційних сіток",
+  "{{count}} deleted reference": "одне видалене посилання",
+  "{{count}} deleted reference_plural": "{{ count }} видалених посилань"
+}
